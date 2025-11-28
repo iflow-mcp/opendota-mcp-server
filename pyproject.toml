@@ -3,7 +3,7 @@ requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "opendota-mcp-server"
+name = "iflow-mcp_opendota-mcp-server"
 version = "0.1.1"
 description = "OpenDota API Model Context Protocol server for AI assistants"
 authors = [
@@ -34,7 +34,12 @@ dependencies = [
     "streamlit",
     "uuid>=1.30",
 ]
-urls = {Repository = "https://github.com/asusevski/opendota-mcp-server"}
+
+[project.scripts]
+opendota-mcp-server = "src.opendota_server.server:main"
+
+[project.urls]
+Repository = "https://github.com/asusevski/opendota-mcp-server"
 
 [project.optional-dependencies]
 dev = [

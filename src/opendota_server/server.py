@@ -1283,7 +1283,11 @@ async def startup():
     return {"status": "ready", "startup_time": time.time()}
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the OpenDota MCP server."""
     logger.info(f"OpenDota API key present: {bool(OPENDOTA_API_KEY)}")
     logger.info("Starting MCP server with stdio transport")
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
